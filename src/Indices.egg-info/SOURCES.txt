@@ -1,0 +1,9 @@
+pyproject.toml
+src/__init__.py
+src/errores.py
+src/indices.py
+src/letras.py
+src/Indices.egg-info/PKG-INFO
+src/Indices.egg-info/SOURCES.txt
+src/Indices.egg-info/dependency_links.txt
+src/Indices.egg-info/top_level.txt

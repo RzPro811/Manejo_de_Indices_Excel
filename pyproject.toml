@@ -1,0 +1,12 @@
+[project]
+name = "Indices"
+version = "0.1.0"
+description = "Para manejo de indices en python openpyxl"
+authors = [
+    { name = "Ramiro" }
+]
+dependencies = []
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
